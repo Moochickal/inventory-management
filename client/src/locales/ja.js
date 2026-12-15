@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -112,6 +113,16 @@ export default {
     onTimeDelivery: '定時配達',
     itemsCount: '{count}件',
     quantity: '数量',
+    submittedOrders: {
+      title: '発注済み注文',
+      empty: '発注済みの補充注文はまだありません。',
+      orderNumber: '注文番号',
+      items: '品目数',
+      totalCost: '合計コスト',
+      leadTime: 'リードタイム(日)',
+      expectedDelivery: '配達予定日',
+      status: 'ステータス'
+    },
     table: {
       orderNumber: '注文番号',
       orderId: '注文ID',
@@ -126,6 +137,33 @@ export default {
       status: 'ステータス',
       expectedDelivery: '予定配達日',
       actualDelivery: '実際の配達日'
+    }
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予測される不足分に基づき、予算内で補充発注を計画します',
+    budget: '予算',
+    budgetSlider: '補充予算',
+    selectedTotal: '選択合計',
+    remaining: '残予算',
+    leadTime: '発注リードタイム',
+    days: '{count}日',
+    noShortfalls: '需要に対して不足が予測される品目はありません。',
+    placeOrder: '発注する',
+    placing: '発注中...',
+    success: '注文 {orderNumber} を発注しました。配達予定日: {date}',
+    failed: '発注に失敗しました',
+    loadFailed: '予測データの読み込みに失敗しました',
+    table: {
+      select: '選択',
+      item: 'SKU / 品目',
+      shortfall: '不足数',
+      unitCost: '単価',
+      leadTime: 'リードタイム(日)',
+      quantity: '発注数量',
+      lineCost: '明細金額'
     }
   },
 
